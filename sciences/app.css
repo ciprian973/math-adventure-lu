@@ -20,7 +20,7 @@ button.small { padding: 6px 12px; font-size: .9em; }
 .when { background: #fff4dc; border: 1px solid #f1d79a; border-radius: 10px; padding: 8px 12px; display: inline-block; margin: 10px 0 0; }
 .bigbtns { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; margin-top: 16px; }
 .big { padding: 16px; font-size: 1.15em; text-align: left; border-radius: 16px; }
-.big span { display: block; font-size: .75em; font-weight: 400; opacity: .9; }
+button.big span { display: block; font-size: .75em; font-weight: 400; opacity: .9; }
 .big.test { background: #6a4fc9; } .big.test:hover { background: #5839b8; }
 .big.mix { background: #1f9d8d; } .big.mix:hover { background: #17867a; }
 .big.err { background: #e07b39; } .big.err:hover:not(:disabled) { background: #c7662a; }
@@ -50,7 +50,7 @@ button.small { padding: 6px 12px; font-size: .9em; }
 .qfig { position: sticky; top: 8px; }
 @media (max-width: 700px) {
   .qcard.withfig { grid-template-columns: 1fr; }
-  .qfig { position: static; max-width: 360px; margin: 0 auto; }
+  .qfig { position: static; max-width: 440px; margin: 0 auto; }
 }
 .qhead { display: flex; gap: 8px; align-items: flex-start; }
 .qtext { font-size: 1.15em; margin: 0; flex: 1; }
@@ -141,3 +141,4 @@ textarea { margin-top: 12px; resize: vertical; }
 .result .tbl { max-width: 460px; margin: 10px auto; text-align: left; }
 .stars { font-size: 2.4em; letter-spacing: 6px; }
 .score { font-size: 1.3em; }
+.fig image { mix-blend-mode: multiply; }
