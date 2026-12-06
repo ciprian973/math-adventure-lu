@@ -43,7 +43,7 @@
     speiche: { f: [['die', 'Speiche']], ro: 'radiusul' },
     handknochen: { f: [['die', 'Handknochen']], ro: 'oasele mâinii' },
     fingerknochen: { f: [['die', 'Fingerknochen']], ro: 'oasele degetelor' },
-    oberschenkelknochen: { f: [['der', 'Oberschenkelknochen'], ['der', 'Oberschenkel', 1]], ro: 'femurul (osul coapsei)' },
+    oberschenkelknochen: { f: [['der', 'Oberschenkelknochen'], ['der', 'Oberschenkel', 'half']], ro: 'femurul (osul coapsei)' },
     schienbein: { f: [['das', 'Schienbein']], ro: 'tibia (fluierul piciorului)' },
     wadenbein: { f: [['das', 'Wadenbein']], ro: 'peroneul (fibula)' },
     fussknochen: { f: [['die', 'Fußknochen']], ro: 'oasele labei piciorului' },
@@ -294,7 +294,7 @@
   add({ id: 'wir-mc-nerv', topic: 'wir', type: 'mc', q: 'Was geht vom Nervenstrang in den ganzen Körper?', ro: 'Ce pleacă din cordonul nervos spre tot corpul?', opts: ['die Nerven', 'die Bandscheiben', 'die Wirbel', 'die Rippen'], a: 0 });
 
   /* ================= Milch und Fisch ================= */
-  add({ id: 'mil-open', topic: 'mil', type: 'open', weight: 2, q: 'Warum sollten <b>Milch und Fisch</b> auf deinem Speiseplan stehen?', ro: 'De ce ar trebui să mănânci lapte și pește?',
+  add({ id: 'mil-open', topic: 'mil', type: 'open', q: 'Warum sollten <b>Milch und Fisch</b> auf deinem Speiseplan stehen?', ro: 'De ce ar trebui să mănânci lapte și pește?',
     ideas: [{ l: 'für die Knochen', re: /knochen/ }, { l: 'Calcium', re: /[ck]al[czk]{1,2}i?um/ }, { l: 'Phosphor', re: /(ph|f)os(ph|f)or/ },
       { l: 'Eiweiße (Proteine)', re: /eiwei|protein/ }, { l: 'Härte (hart)', re: /h(ae|a)rt|fest/ }, { l: 'Biegsamkeit (biegsam)', re: /biegsam|biegbar|flexib|elastisch/ }],
     model: 'Weil unsere Knochen aus Calcium, Phosphor und Eiweißen (Proteinen) bestehen. Diese Stoffe sind in Milch und Fisch. Sie geben den Knochen Härte und Biegsamkeit.' });

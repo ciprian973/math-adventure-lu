@@ -47,7 +47,11 @@
     const parts = txt.split(' ');
     if (ARTS.includes(parts[0]) && parts.length > 1) { art = parts.shift(); txt = parts.join(' '); }
     txt = txt.replace(/ /g, '');
-    const exact = want.f.find(([, w]) => norm(w).replace(/ /g, '') === txt);
+    const matches = want.f.filter(([, w]) => norm(w).replace(/ /g, '') === txt);
+    const exact = (art && matches.find(f => f[0] === art)) || matches[0];
+    if (exact && exact[2] === 'half') {
+      return { st: 'almost', msg: `Fast! Schreib das ganze Wort: <b>${main}</b>` };
+    }
     if (exact) {
       const full = exact[0] + ' ' + exact[1];
       if (art && art !== exact[0]) return { st: 'almost', msg: `Das Wort stimmt, aber der Artikel ist <b>${exact[0]}</b>: <b>${full}</b>` };
